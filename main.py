@@ -62,7 +62,7 @@ def auth_callback(request: Request):
 
     # Save creds properly
     user_credentials["creds"] = creds.to_json()
-    return {"message": "Authentication successful!"}
+    return RedirectResponse(url="http://localhost:3000/")
 
 
 @app.get("/emails")
