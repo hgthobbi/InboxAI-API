@@ -8,6 +8,10 @@ from googleapiclient.discovery import build
 import google.oauth2.credentials
 from google.oauth2.credentials import Credentials
 from googleapiclient.http import BatchHttpRequest
+from dotenv import load_dotenv
+
+load_dotenv()
+GOOGLE_CLIENT_SECRETS_FILE = os.getenv("GOOGLE_CLIENT_SECRETS_FILE")
 
 os.environ["OAUTHLIB_INSECURE_TRANSPORT"] = "1"
 
